@@ -1,6 +1,6 @@
 # Olá, eu sou o Bruno 👋
 
-Desenvolvedor **.NET / C#** com mais de 5 anos de experiência em back-end, integrações e projetos full stack. Trabalho com add-ons e integrações para **SAP Business One** (DI API, UI API, HANA) e com aplicações web em **React**.
+Desenvolvedor **.NET / C#** desde 2022, com experiência em back-end, integrações e projetos full stack. Trabalho com add-ons e integrações para **SAP Business One** (DI API, UI API, HANA) e com aplicações web em **React**.
 
 📍 Toledo, PR · 🎓 Sistemas para Internet na UTFPR
 
