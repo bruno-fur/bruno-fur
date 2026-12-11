@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c1a30,100:3b82f6&height=170&section=header&text=Bruno%20Fidelis%20Furtado&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack+Pleno;Base+forte+em+C%23+e+.NET;React+%C2%B7+TypeScript+%C2%B7+Node.js;APIs%2C+integra%C3%A7%C3%B5es+e+SAP+Business+One" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=620&lines=C%23+%C2%B7+.NET+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Node.js;APIs+e+integra%C3%A7%C3%B5es+entre+sistemas;Do+ERP+%C3%A0+web" alt="Typing SVG"/></a>
 
 <br/>
 
