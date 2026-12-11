@@ -1,45 +1,87 @@
-# Olá, eu sou o Bruno 👋
+<div align="center">
 
-Desenvolvedor **.NET / C#** desde 2022, com experiência em back-end, integrações e projetos full stack. Trabalho com add-ons e integrações para **SAP Business One** (DI API, UI API, HANA) e com aplicações web em **React**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c1a30,100:3b82f6&height=170&section=header&text=Bruno%20Fidelis%20Furtado&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
-📍 Toledo, PR · 🎓 Sistemas para Internet na UTFPR
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack+Pleno;Base+forte+em+C%23+e+.NET;React+%C2%B7+TypeScript+%C2%B7+Node.js;APIs%2C+integra%C3%A7%C3%B5es+e+SAP+Business+One" alt="Typing SVG"/></a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/brunofur"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Toledo%2C%20PR-0c1a30?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=bruno-fur&style=for-the-badge&color=3b82f6&label=VISITAS"/>
+
+</div>
 
 ---
 
-### 🛠️ Stack
+### 👨‍💻 Sobre mim
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![SAP HANA](https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=flat&logo=sap&logoColor=white)
-![SAP Business One](https://img.shields.io/badge/SAP%20Business%20One-0FAAFF?style=flat&logo=sap&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+Desenvolvedor full stack desde 2022, com base forte em **C# e .NET**. Construo add-ons, integrações e APIs para empresas que usam **SAP Business One**, e aplicações web com **React e TypeScript**. Gosto de pegar um problema do começo ao fim, da especificação até a produção, e me adapto rápido a novas linguagens e ferramentas.
+
+- 🔭 Hoje: add-ons, integrações e portais web para empresas que usam SAP Business One
+- 🧩 Projetos próprios: um software de controle de iluminação e um jogo online
+- 🎓 Sistemas para Internet na UTFPR · certificação em SAP Fiori
+- 🤖 Uso IA no dia a dia de desenvolvimento
+
+---
+
+### 🛠️ Tecnologias
+
+<div align="center">
+
+**Back-end**<br/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs,python,java&theme=dark"/>
+
+**Front-end**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css&theme=dark"/>
+
+**Dados e infraestrutura**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,docker,git,github,githubactions,grafana,vercel&theme=dark"/>
+
+<img src="https://img.shields.io/badge/SAP%20Business%20One-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+
+</div>
 
 ---
 
 ### 🚀 Projetos em destaque
 
-**[BereiaShow](https://bruno-fur.github.io/bereiashow-releases)**: software desktop para controlar a iluminação DMX de igrejas ao vivo, por tela touch, via Art-Net com a Lumikit PRO 2.
-- Engine DMX em thread dedicada a 40 Hz, sem alocação por quadro, com o protocolo Art-Net implementado do zero
-- Arquitetura em processos separados (ASP.NET Core + SignalR / WPF + WebView2), com watchdog que reinicia o servidor sem apagar as luzes
-- UI em React + TypeScript (zustand), integrações com Holyrics, Sonoff e detecção de BPM pelo áudio, testes com xUnit e instalador Inno Setup
-- `.NET 8` `C#` `ASP.NET Core` `SignalR` `WPF` `React` `TypeScript` `xUnit`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Bereia](https://bereia-br.vercel.app)**: plataforma web da juventude, com estudo bíblico numa vila virtual multiplayer e o jogo *Nos Dias de Jesus*.
-- Presença e posição em tempo real, e voz por proximidade em WebRTC
-- Login com Google, Postgres com RLS e Storage no Supabase, além de PWA instalável
-- `JavaScript` `React` `Vite` `Supabase` `PostgreSQL` `WebRTC` `Vercel`
+#### 💡 [BereiaShow](https://github.com/bruno-fur/bereiashow-releases)
+Software desktop para controlar a iluminação de palco de igrejas ao vivo, por tela touch, conversando com o hardware pelo protocolo Art-Net.
+
+`.NET 8` `ASP.NET Core` `SignalR` `WPF` `React` `TypeScript`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎮 [Bereia](https://bereia-br.vercel.app)
+Jogo online multiplayer para jovens, com vila virtual, voz entre jogadores e o simulador bíblico *Nos Dias de Jesus*.
+
+`React` `Vite` `Supabase` `PostgreSQL` `WebRTC`
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 📫 Contato
+### 📊 GitHub
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunofur)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bruno-fur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruno-fur&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bruno-fur&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+
+<img src="https://raw.githubusercontent.com/bruno-fur/bruno-fur/output/github-snake-dark.svg" width="95%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:0c1a30&height=100&section=footer" width="100%"/>
