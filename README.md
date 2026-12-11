@@ -54,7 +54,7 @@ Desenvolvedor full stack desde 2022, com base forte em **C# e .NET**. Construo a
 |---|---|---|
 | ⚙️ **Add-on de automação** | Substitui as procedures TransactionNotification e PostTransactionNotice do SAP Business One por regras de validação e automação configuradas em tela | `C#` `.NET` `UI API` `DI API` |
 | 🏦 **Portal de Conciliação Bancária** | Sistema web que compara os saldos do SAP com os extratos bancários e aponta as divergências | `Next.js` `React` `TypeScript` `PostgreSQL` `Docker` |
-| 💰 **Comissionamento** | Calcula as comissões de vendas a partir dos documentos do SAP Business One | `C#` `.NET` `SAP Business One` |
+| 💰 **Add-on de comissionamento** | Acompanha as vendas de cada vendedor no SAP Business One, compara com as metas e calcula as comissões | `C#` `.NET` `UI API` `DI API` |
 | 🔄 **Integração Salesforce e SAP** | Sincroniza clientes, documentos e títulos financeiros entre os dois sistemas | `C#` `.NET` `Service Layer` `SAP HANA` |
 | 🔌 **Integrações e serviços** | APIs e serviços que conectam o SAP a sistemas financeiros, de compras e de produção | `.NET 8` `SQL Server` `JWT` `Serilog` |
 | 📈 **Plataforma de monitoramento** | Painéis e alertas para acompanhar as integrações de cada cliente | `Supabase` `Grafana` `GitHub Actions` |
