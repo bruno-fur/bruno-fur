@@ -46,14 +46,15 @@ Desenvolvedor full stack desde 2022, com base forte em **C# e .NET**. Construo a
 
 ---
 
-### 💼 Projetos na Nexx Consulting
+### 💼 Projetos profissionais em destaque
 
-> Código privado da empresa. Aqui fica só o que cada projeto faz.
+> Projetos feitos para empresas, com código privado. Aqui fica só o que cada um faz.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
 | ⚙️ **Add-on de automação** | Substitui as procedures TransactionNotification e PostTransactionNotice do SAP Business One por regras de validação e automação configuradas em tela | `C#` `.NET` `UI API` `DI API` |
 | 🏦 **Portal de Conciliação Bancária** | Sistema web que compara os saldos do SAP com os extratos bancários e aponta as divergências | `Next.js` `React` `TypeScript` `PostgreSQL` `Docker` |
+| 💰 **Comissionamento** | Calcula as comissões de vendas a partir dos documentos do SAP Business One | `C#` `.NET` `SAP Business One` |
 | 🔄 **Integração Salesforce e SAP** | Sincroniza clientes, documentos e títulos financeiros entre os dois sistemas | `C#` `.NET` `Service Layer` `SAP HANA` |
 | 🔌 **Integrações e serviços** | APIs e serviços que conectam o SAP a sistemas financeiros, de compras e de produção | `.NET 8` `SQL Server` `JWT` `Serilog` |
 | 📈 **Plataforma de monitoramento** | Painéis e alertas para acompanhar as integrações de cada cliente | `Supabase` `Grafana` `GitHub Actions` |
